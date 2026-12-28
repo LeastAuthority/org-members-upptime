@@ -334,23 +334,23 @@
     "url": "$URL_SUITECRM_LA",
     "icon": "https://raw.githubusercontent.com/LeastAuthority/org-members-upptime/master/assets/suitecrm.ico",
     "slug": "suite-crm-la",
-    "status": "down",
+    "status": "up",
     "uptime": "99.95%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.40%",
+    "uptimeWeek": "99.91%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.90%",
     "time": 911,
-    "timeDay": 563,
-    "timeWeek": 704,
-    "timeMonth": 671,
+    "timeDay": 708,
+    "timeWeek": 737,
+    "timeMonth": 681,
     "timeYear": 872,
     "dailyMinutesDown": {
       "2026-02-25": 16,
       "2026-09-14": 497,
       "2026-10-17": 18,
       "2026-10-21": 4,
-      "2026-12-28": 1
+      "2026-12-28": 9
     }
   },
   {
